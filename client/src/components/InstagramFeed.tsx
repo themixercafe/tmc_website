@@ -17,7 +17,7 @@ import imgTartine from "@assets/carousel/tartine_new_sq.jpg";
 import imgCilbir from "@assets/carousel/cilbir_matched_base.png";
 import imgBrazilianOmelette from "@assets/brazilian_omelette_1786638409212.png";
 import imgSucuk from "@assets/carousel/sucuk_board.png";
-import imgTurkishTea from "@assets/carousel/turkish_tea_sq.jpg";
+import imgTurkishTea from "@assets/carousel/turkish_tea_delight.png";
 import imgTurkishCoffee from "@assets/turkish_coffee_delight.png";
 import imgWafflesNew from "@assets/carousel/waffles_sq.jpg";
 import imgAcai from "@assets/acai_bowl_bright_bg.png";
