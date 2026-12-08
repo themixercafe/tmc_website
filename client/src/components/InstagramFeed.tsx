@@ -22,7 +22,7 @@ import imgCafeInterior from "@assets/IMG_8811_1786632085546.jpg";
 import imgTurkishTea from "@assets/Turkish_Tea_1786708566301.jpg";
 import imgTurkishTray from "@assets/Turkish_single_tray_clean.jpg";
 import imgWafflesNew from "@assets/Quartered_Waffle_with_Sweet_Toppings_1796743679407.webp";
-import imgAcai from "@assets/acai_new)_1793895296530.png";
+import imgAcai from "@assets/acai_bowl_clean.png";
 import imgTurkishSausageSand from "@assets/Turkish_sausage_sand._1786717907268.png";
 
 const instagramPosts = [
