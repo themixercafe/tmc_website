@@ -8,37 +8,35 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 
-// Cafe Photos
-import imgBaklava from "@assets/Baklava_UberEats_2880x2304_1786544856975.jpg";
+// Cafe Photos (all uniform square framing)
+import imgBaklava from "@assets/carousel/baklava_sq.jpg";
 import imgMenemen from "@assets/menemen_black_pot_large.png";
-import imgBenedict from "@assets/eggbenedict_1786637834011.png";
-import imgTurkishSausage from "@assets/Turkish_Sausage_1786545424470.jpg";
-import imgTurkey from "@assets/Turkey_sand_3_1786545548991.png";
-import imgTartine from "@assets/Tartine_1786637872852.png";
+import imgBenedict from "@assets/carousel/benedict_sq.jpg";
+import imgTurkey from "@assets/carousel/turkey_sq.jpg";
+import imgTartine from "@assets/carousel/tartine_new_sq.jpg";
 import imgCilbir from "@assets/Cilbir_1796745022877.png";
 import imgBrazilianOmelette from "@assets/brazilian_omelette_1786638409212.png";
 import imgSucuk from "@assets/sucuk_black_bowl.jpg";
-import imgCafeInterior from "@assets/IMG_8811_1786632085546.jpg";
-import imgTurkishTea from "@assets/Turkish_Tea_1786708566301.jpg";
-import imgTurkishTray from "@assets/Turkish_single_tray_clean.jpg";
-import imgWafflesNew from "@assets/Quartered_Waffle_with_Sweet_Toppings_1796743679407.webp";
+import imgTurkishTea from "@assets/carousel/turkish_tea_sq.jpg";
+import imgTurkishCoffee from "@assets/turkish_coffee_delight.png";
+import imgWafflesNew from "@assets/carousel/waffles_sq.jpg";
 import imgAcai from "@assets/acai_bowl_bright_bg.png";
-import imgTurkishSausageSand from "@assets/Turkish_sausage_sand._1786717907268.png";
+import imgTurkishSausageSand from "@assets/carousel/turkish_sausage_sq.jpg";
 
 const instagramPosts = [
   { id: 16, image: imgAcai, caption: "Açaí bowl #acai #themixercafe", objectPosition: "center" },
-  { id: 1, image: imgBaklava, caption: "Fresh pistachio baklava — a Turkish sweet treat! 🇹🇷 #baklava #turkishdessert #themixercafe" },
+  { id: 1, image: imgBaklava, caption: "Fresh pistachio baklava — a Turkish sweet treat! 🇹🇷 #baklava #turkishdessert #themixercafe", objectPosition: "center" },
   { id: 2, image: imgMenemen, caption: "Turkish scrambled eggs done right 🍳🇹🇷 #menemen #turkishbreakfast #themixercafe", objectPosition: "center" },
-  { id: 4, image: imgBenedict, caption: "Dear Benedict — poached eggs, Hollandaise & Canadian bacon on a croissant 🥚🥐 #brunch #themixercafe" },
-  { id: 6, image: imgTurkey, caption: "Turkey sandwich on multigrain — fresh, clean & delicious 🥪 #sandwich #themixercafe" },
-  { id: 8, image: imgTartine, caption: "Croissant Tartine — two eggs, bacon, Swiss cheese, jam & butter 🥐🍳 #croissanttartine #frenchbreakfast #themixercafe" },
-  { id: 9, image: imgCilbir, caption: "Çılbır — two poached eggs on garlic yogurt with butter spice sauce 🍳🇹🇷 #cilbir #turkishbreakfast #themixercafe" },
-  { id: 10, image: imgBrazilianOmelette, caption: "Brazilian omelette stuffed with ham, cheese & green onion 🇧🇷🍳 #brazilianbreakfast #omelette #themixercafe" },
-  { id: 11, image: imgSucuk, caption: "Sucuk Yumurta — Turkish sausage with two eggs cooked in a skillet 🇹🇷🍳 #sucuk #turkishbreakfast #themixercafe" },
-  { id: 12, image: imgTurkishTea, caption: "Turkish çay — served the traditional way in a tulip glass ☕🇹🇷 #turkishtea #cay #themixercafe" },
-  { id: 13, image: imgTurkishTray, caption: "Turkish coffee on a silver tray — elegance in every sip ☕✨ #turkishcoffee #themixercafe" },
+  { id: 4, image: imgBenedict, caption: "Dear Benedict — poached eggs, Hollandaise & Canadian bacon on a croissant 🥚🥐 #brunch #themixercafe", objectPosition: "center" },
+  { id: 6, image: imgTurkey, caption: "Turkey sandwich on multigrain — fresh, clean & delicious 🥪 #sandwich #themixercafe", objectPosition: "center" },
+  { id: 8, image: imgTartine, caption: "Croissant Tartine — two eggs, bacon, Swiss cheese, jam & butter 🥐🍳 #croissanttartine #frenchbreakfast #themixercafe", objectPosition: "center" },
+  { id: 9, image: imgCilbir, caption: "Çılbır — two poached eggs on garlic yogurt with butter spice sauce 🍳🇹🇷 #cilbir #turkishbreakfast #themixercafe", objectPosition: "center" },
+  { id: 10, image: imgBrazilianOmelette, caption: "Brazilian omelette stuffed with ham, cheese & green onion 🇧🇷🍳 #brazilianbreakfast #omelette #themixercafe", objectPosition: "center" },
+  { id: 11, image: imgSucuk, caption: "Sucuk Yumurta — Turkish sausage with two eggs cooked in a skillet 🇹🇷🍳 #sucuk #turkishbreakfast #themixercafe", objectPosition: "center" },
+  { id: 12, image: imgTurkishTea, caption: "Turkish çay — served the traditional way in a tulip glass ☕🇹🇷 #turkishtea #cay #themixercafe", objectPosition: "center" },
+  { id: 13, image: imgTurkishCoffee, caption: "Turkish coffee with Turkish delight on the side — elegance in every sip ☕✨ #turkishcoffee #themixercafe", objectPosition: "center" },
   { id: 14, image: imgWafflesNew, caption: "Belgian waffles with Nutella, fresh fruit, whipped cream & maple syrup #waffles #themixercafe", objectPosition: "center" },
-  { id: 15, image: imgTurkishSausageSand, caption: "Turkish Sausage sandwich — Sucuk, tomatoes, arugula & Swiss on multigrain 🇹🇷🥪 #sucuk #turkishsausage #themixercafe" },
+  { id: 15, image: imgTurkishSausageSand, caption: "Turkish Sausage sandwich — Sucuk, tomatoes, arugula & Swiss on multigrain 🇹🇷🥪 #sucuk #turkishsausage #themixercafe", objectPosition: "center" },
 ];
 
 export default function InstagramFeed() {
