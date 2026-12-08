@@ -10,7 +10,7 @@ import {
 
 // Cafe Photos
 import imgBaklava from "@assets/Baklava_UberEats_2880x2304_1786544856975.jpg";
-import imgMenemen from "@assets/menemen_black_pot.png";
+import imgMenemen from "@assets/menemen_black_pot_large.png";
 import imgBenedict from "@assets/eggbenedict_1786637834011.png";
 import imgTurkishSausage from "@assets/Turkish_Sausage_1786545424470.jpg";
 import imgTurkey from "@assets/Turkey_sand_3_1786545548991.png";
