@@ -2,23 +2,23 @@ import heroImage from "@assets/hero_professional_tags.jpg";
 
 export default function Hero() {
   return (
-    <section className="relative h-[85vh] min-h-[580px] flex items-center justify-center overflow-hidden">
-      {/* Background Image — framed from bottom so all pastries are fully visible and brightened */}
+    <section className="relative h-[92vh] min-h-[640px] flex items-center justify-center overflow-hidden">
+      {/* Background Image — balanced framing so the French painting, evil eye, and all pastries are visible */}
       <div className="absolute inset-0 z-0">
         <img
           src={heroImage}
           alt="Table spread with Brazilian, Turkish and French food"
-          className="w-full h-full object-cover object-bottom brightness-[1.14] contrast-[1.03] saturate-[1.08]"
+          className="w-full h-full object-cover object-[center_72%] brightness-[1.12] contrast-[1.03] saturate-[1.06]"
         />
-        {/* Smooth feathered fog over the tables/background — fades seamlessly into the sharp pastry counter */}
+        {/* Soft fog band focused on the dining tables only — leaves the French frame & evil eye above and pastries below clear */}
         <div
           className="absolute inset-0 pointer-events-none"
           style={{
-            backdropFilter: "blur(16px)",
-            WebkitBackdropFilter: "blur(16px)",
-            background: "rgba(255, 250, 242, 0.14)",
-            maskImage: "linear-gradient(to bottom, black 0%, black 38%, transparent 53%)",
-            WebkitMaskImage: "linear-gradient(to bottom, black 0%, black 38%, transparent 53%)",
+            backdropFilter: "blur(8px)",
+            WebkitBackdropFilter: "blur(8px)",
+            background: "rgba(255, 250, 242, 0.08)",
+            maskImage: "linear-gradient(to bottom, transparent 0%, transparent 32%, black 44%, black 52%, transparent 62%)",
+            WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, transparent 32%, black 44%, black 52%, transparent 62%)",
           }}
         />
         {/* Subtle top gradient for navbar legibility */}
@@ -26,7 +26,7 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative -translate-y-24 md:-translate-y-32 z-10 container mx-auto px-4 text-center text-white max-w-4xl">
+      <div className="relative -translate-y-16 md:-translate-y-24 z-10 container mx-auto px-4 text-center text-white max-w-4xl">
         <div className="animate-in slide-in-from-bottom-10 fade-in duration-1000">
           <h1
             className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-serif font-bold mb-6 leading-tight text-white"
