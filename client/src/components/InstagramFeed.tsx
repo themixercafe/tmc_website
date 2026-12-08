@@ -21,7 +21,7 @@ import imgSucuk from "@assets/sucuk_black_bowl.jpg";
 import imgCafeInterior from "@assets/IMG_8811_1786632085546.jpg";
 import imgTurkishTea from "@assets/Turkish_Tea_1786708566301.jpg";
 import imgTurkishTray from "@assets/Turkish_single_tray_clean.jpg";
-import imgWafflesNew from "@assets/banana_waffles_1793631513937.png";
+import imgWafflesNew from "@assets/Quartered_Waffle_with_Sweet_Toppings_1796743679407.webp";
 import imgAcai from "@assets/acai_new)_1793895296530.png";
 import imgTurkishSausageSand from "@assets/Turkish_sausage_sand._1786717907268.png";
 
@@ -37,7 +37,7 @@ const instagramPosts = [
   { id: 11, image: imgSucuk, caption: "Sucuk Yumurta — Turkish sausage with two eggs cooked in a skillet 🇹🇷🍳 #sucuk #turkishbreakfast #themixercafe" },
   { id: 12, image: imgTurkishTea, caption: "Turkish çay — served the traditional way in a tulip glass ☕🇹🇷 #turkishtea #cay #themixercafe" },
   { id: 13, image: imgTurkishTray, caption: "Turkish coffee on a silver tray — elegance in every sip ☕✨ #turkishcoffee #themixercafe" },
-  { id: 14, image: imgWafflesNew, caption: "Banana waffles with Nutella drizzle #waffles #themixercafe", objectPosition: "center" },
+  { id: 14, image: imgWafflesNew, caption: "Belgian waffles with Nutella, fresh fruit, whipped cream & maple syrup #waffles #themixercafe", objectPosition: "center" },
   { id: 15, image: imgTurkishSausageSand, caption: "Turkish Sausage sandwich — Sucuk, tomatoes, arugula & Swiss on multigrain 🇹🇷🥪 #sucuk #turkishsausage #themixercafe" },
 ];
 
