@@ -59,8 +59,8 @@
     ],
     "Cookies & Sweets": [
       { "name": "Brownie", "description": "Triple chocolate. Served hot with whipped cream.", "price": "$4.00", "popular": true },
-      { "name": "Dry Baklava", "description": "Fresh pistachios with Ghee butter.", "price": "$4.00", "popular": false },
-      { "name": "Pinch Cookies", "description": "Walnuts, pistachios, or a fig and walnut mix.", "price": "$1.75", "popular": false }
+      { "name": "Dry Baklava", "description": "Fresh pistachios with Ghee butter.", "price": "$4.00", "popular": true },
+      { "name": "Pinch Cookies", "description": "Walnuts, pistachios, or a fig and walnut mix.", "price": "$1.75", "popular": true }
     ]
   },
   "beverages": {
