@@ -10,7 +10,7 @@ import {
 
 // Cafe Photos
 import imgBaklava from "@assets/Baklava_UberEats_2880x2304_1786544856975.jpg";
-import imgMenemen from "@assets/Mdnemen_1786637802919.png";
+import imgMenemen from "@assets/Menemen_UberEats_2880x2304_1796743995303.jpg";
 import imgBenedict from "@assets/eggbenedict_1786637834011.png";
 import imgTurkishSausage from "@assets/Turkish_Sausage_1786545424470.jpg";
 import imgTurkey from "@assets/Turkey_sand_3_1786545548991.png";
@@ -22,7 +22,7 @@ import imgCafeInterior from "@assets/IMG_8811_1786632085546.jpg";
 import imgTurkishTea from "@assets/Turkish_Tea_1786708566301.jpg";
 import imgTurkishTray from "@assets/Turkish_single_tray_clean.jpg";
 import imgWafflesNew from "@assets/Quartered_Waffle_with_Sweet_Toppings_1796743679407.webp";
-import imgAcai from "@assets/acai_bowl_clean.png";
+import imgAcai from "@assets/acai_bowl_large.png";
 import imgTurkishSausageSand from "@assets/Turkish_sausage_sand._1786717907268.png";
 
 const instagramPosts = [
