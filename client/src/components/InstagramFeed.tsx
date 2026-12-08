@@ -10,7 +10,7 @@ import {
 
 // Cafe Photos
 import imgBaklava from "@assets/Baklava_UberEats_2880x2304_1786544856975.jpg";
-import imgMenemen from "@assets/Menemen_UberEats_2880x2304_1796743995303.jpg";
+import imgMenemen from "@assets/menemen_black_pot.png";
 import imgBenedict from "@assets/eggbenedict_1786637834011.png";
 import imgTurkishSausage from "@assets/Turkish_Sausage_1786545424470.jpg";
 import imgTurkey from "@assets/Turkey_sand_3_1786545548991.png";
@@ -28,7 +28,7 @@ import imgTurkishSausageSand from "@assets/Turkish_sausage_sand._1786717907268.p
 const instagramPosts = [
   { id: 16, image: imgAcai, caption: "Açaí bowl #acai #themixercafe", objectPosition: "center" },
   { id: 1, image: imgBaklava, caption: "Fresh pistachio baklava — a Turkish sweet treat! 🇹🇷 #baklava #turkishdessert #themixercafe" },
-  { id: 2, image: imgMenemen, caption: "Turkish scrambled eggs done right 🍳🇹🇷 #menemen #turkishbreakfast #themixercafe", objectPosition: "top" },
+  { id: 2, image: imgMenemen, caption: "Turkish scrambled eggs done right 🍳🇹🇷 #menemen #turkishbreakfast #themixercafe", objectPosition: "center" },
   { id: 4, image: imgBenedict, caption: "Dear Benedict — poached eggs, Hollandaise & Canadian bacon on a croissant 🥚🥐 #brunch #themixercafe" },
   { id: 6, image: imgTurkey, caption: "Turkey sandwich on multigrain — fresh, clean & delicious 🥪 #sandwich #themixercafe" },
   { id: 8, image: imgTartine, caption: "Croissant Tartine — two eggs, bacon, Swiss cheese, jam & butter 🥐🍳 #croissanttartine #frenchbreakfast #themixercafe" },
