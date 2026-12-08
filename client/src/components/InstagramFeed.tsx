@@ -12,7 +12,7 @@ import {
 import imgBaklava from "@assets/carousel/baklava_sq.jpg";
 import imgMenemen from "@assets/carousel/menemen_sucuk_base.png";
 import imgBenedict from "@assets/carousel/benedict_sq.jpg";
-import imgTurkey from "@assets/carousel/turkey_breast_slim_halved.png";
+import imgTurkey from "@assets/carousel/turkey_breast_chips_middle.png";
 import imgTartine from "@assets/carousel/tartine_new_sq.jpg";
 import imgCilbir from "@assets/carousel/cilbir_matched_base.png";
 import imgBrazilianOmelette from "@assets/brazilian_omelette_1786638409212.png";
