@@ -21,7 +21,7 @@ import imgTurkishTea from "@assets/carousel/turkish_tea_delight.png";
 import imgTurkishCoffee from "@assets/turkish_coffee_delight.png";
 import imgWafflesNew from "@assets/carousel/waffles_sq.jpg";
 import imgAcai from "@assets/acai_bowl_bright_bg.png";
-import imgTurkishSausageSand from "@assets/carousel/turkish_sausage_sq.jpg";
+import imgTurkishSausageSand from "@assets/carousel/turkish_sausage_platter.png";
 
 const instagramPosts = [
   { id: 16, image: imgAcai, caption: "Açaí bowl #acai #themixercafe", objectPosition: "center" },
