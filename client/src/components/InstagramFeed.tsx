@@ -14,7 +14,7 @@ import imgMenemen from "@assets/carousel/menemen_sucuk_base.png";
 import imgBenedict from "@assets/carousel/benedict_sq.jpg";
 import imgTurkey from "@assets/carousel/turkey_sq.jpg";
 import imgTartine from "@assets/carousel/tartine_new_sq.jpg";
-import imgCilbir from "@assets/carousel/cilbir_flat_base.png";
+import imgCilbir from "@assets/carousel/cilbir_matched_base.png";
 import imgBrazilianOmelette from "@assets/brazilian_omelette_1786638409212.png";
 import imgSucuk from "@assets/carousel/sucuk_board.png";
 import imgTurkishTea from "@assets/carousel/turkish_tea_sq.jpg";
