@@ -35,11 +35,7 @@ export default function Navigation() {
         <div className="hidden md:flex items-center gap-8">
           <a 
             href="#menu"
-            className={`transition-colors font-medium ${
-              isScrolled 
-                ? "text-foreground/80 hover:text-primary" 
-                : "text-white/90 hover:text-white"
-            }`}
+            className="transition-colors font-medium text-white/90 hover:text-secondary"
           >
             Menu
           </a>
@@ -51,11 +47,7 @@ export default function Navigation() {
           </a>
           <a 
             href="#contact"
-            className={`transition-colors font-medium ${
-              isScrolled 
-                ? "text-foreground/80 hover:text-primary" 
-                : "text-white/90 hover:text-white"
-            }`}
+            className="transition-colors font-medium text-white/90 hover:text-secondary"
           >
             Visit Us
           </a>
@@ -64,14 +56,10 @@ export default function Navigation() {
             href="https://www.instagram.com/themixercafe"
             target="_blank"
             rel="noopener noreferrer"
-            className={`transition-colors font-medium hover:scale-110 transform duration-200 ${
-              isScrolled 
-                ? "text-[#E1306C] hover:text-[#C13584]" 
-                : "text-white/90 hover:text-white"
-            }`}
+            className="transition-colors font-medium hover:scale-110 transform duration-200 text-white/90 hover:text-[#E1306C]"
             aria-label="Follow us on Instagram"
           >
-            <Instagram size={22} className={isScrolled ? "" : "text-[#E1306C] md:text-white"} />
+            <Instagram size={22} />
           </a>
 
           <OrderOnlineDialog>
@@ -86,8 +74,9 @@ export default function Navigation() {
 
         {/* Mobile Toggle */}
         <button
-          className={`md:hidden transition-colors ${isScrolled ? "text-primary" : "text-white"}`}
+          className="md:hidden transition-colors text-white hover:text-secondary"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          aria-label="Toggle menu"
         >
           {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -98,21 +87,21 @@ export default function Navigation() {
         <div className="md:hidden absolute top-full left-0 right-0 bg-black border-b border-white/10 p-4 flex flex-col gap-4 shadow-xl animate-in slide-in-from-top-5">
           <a 
             href="#menu"
-            className="text-lg font-medium text-white/80 py-2"
+            className="text-lg font-medium text-white/90 hover:text-secondary py-2"
             onClick={() => setMobileMenuOpen(false)}
           >
             Menu
           </a>
           <a 
             href="#about"
-            className="text-lg font-medium text-white/80 py-2"
+            className="text-lg font-medium text-secondary py-2"
             onClick={() => setMobileMenuOpen(false)}
           >
             Our Story
           </a>
           <a 
             href="#contact"
-            className="text-lg font-medium text-white/80 py-2"
+            className="text-lg font-medium text-white/90 hover:text-secondary py-2"
             onClick={() => setMobileMenuOpen(false)}
           >
             Visit Us
@@ -122,7 +111,7 @@ export default function Navigation() {
             href="https://www.instagram.com/themixercafe"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-lg font-medium text-foreground py-2 flex items-center gap-2 group"
+            className="text-lg font-medium text-white/90 hover:text-secondary py-2 flex items-center gap-2 group"
             onClick={() => setMobileMenuOpen(false)}
           >
             <Instagram size={20} className="text-[#E1306C] group-hover:scale-110 transition-transform" />
@@ -131,7 +120,7 @@ export default function Navigation() {
 
           <OrderOnlineDialog>
             <Button 
-              className="w-full bg-primary hover:bg-primary/90 text-primary-foreground"
+              className="w-full bg-secondary hover:bg-secondary/90 text-secondary-foreground font-semibold"
             >
               Order Online
             </Button>
