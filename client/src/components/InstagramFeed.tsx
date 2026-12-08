@@ -15,7 +15,7 @@ import imgBenedict from "@assets/eggbenedict_1786637834011.png";
 import imgTurkishSausage from "@assets/Turkish_Sausage_1786545424470.jpg";
 import imgTurkey from "@assets/Turkey_sand_3_1786545548991.png";
 import imgTartine from "@assets/Tartine_1786637872852.png";
-import imgCilbir from "@assets/ChatGPT_Image_Jul_4,_2026,_11_41_45_AM_1786638222613.png";
+import imgCilbir from "@assets/Cilbir_1796745022877.png";
 import imgBrazilianOmelette from "@assets/brazilian_omelette_1786638409212.png";
 import imgSucuk from "@assets/sucuk_black_bowl.jpg";
 import imgCafeInterior from "@assets/IMG_8811_1786632085546.jpg";
