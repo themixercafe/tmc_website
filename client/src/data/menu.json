@@ -55,7 +55,6 @@
       { "name": "Apple Turn Over Croissant", "description": "Flaky pastries filled with a warm, spiced apple mixture.", "price": "$3.25", "popular": false }
     ],
     "Savories": [
-      { "name": "Pão de Queijo", "description": "Pão de queijo is a small, baked Brazilian cheese bread with a chewy, elastic interior and a slightly crisp exterior, made primarily from tapioca (cassava) flour and cheese.", "price": "$1.55", "popular": true },
       { "name": "Feta Spinach Croissant", "description": "Soft croissant filled with a mixture of feta cheese and spinach.", "price": "", "popular": false }
     ],
     "Cookies & Sweets": [
