@@ -33,7 +33,7 @@ import smoothieBerry from "@assets/mixed-berry-smoothie-2-min_1787066623486.jpg"
 import smoothieMango from "@assets/Mango-Pineapple-Smoothie-3_1787066623486.webp";
 import smoothieSunrise from "@assets/strawberry-mango-smoothie-1_1787074399873.jpg";
 import smoothieStrawberry from "@assets/smoothie_strawberry_white.jpg";
-import acaiImage from "@assets/acai_bowl_large.png";
+import acaiImage from "@assets/acai_bowl_bright_bg.png";
 import cappuccinoImage from "@assets/Cappuccino_with_latte_art_and_sugar(1)_1786888289473.png";
 import matchaImage from "@assets/Iced_matcha_latte_and_accessories(1)_1786888381418.png";
 import turkishTeaDrinkImage from "@assets/turkish_tea_4_1786888400190.webp";
