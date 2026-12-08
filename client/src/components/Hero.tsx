@@ -1,4 +1,4 @@
-import heroImage from "@assets/IMG_8811_1786632258425.jpg";
+import heroImage from "@assets/hero_professional_tags.jpg";
 
 export default function Hero() {
   return (
@@ -17,8 +17,8 @@ export default function Hero() {
             backdropFilter: "blur(16px)",
             WebkitBackdropFilter: "blur(16px)",
             background: "rgba(255, 250, 242, 0.14)",
-            maskImage: "linear-gradient(to bottom, black 0%, black 52%, transparent 67%)",
-            WebkitMaskImage: "linear-gradient(to bottom, black 0%, black 52%, transparent 67%)",
+            maskImage: "linear-gradient(to bottom, black 0%, black 38%, transparent 53%)",
+            WebkitMaskImage: "linear-gradient(to bottom, black 0%, black 38%, transparent 53%)",
           }}
         />
         {/* Subtle top gradient for navbar legibility */}
