@@ -11,7 +11,7 @@ import {
 // Cafe Photos (all uniform square framing)
 import imgBaklava from "@assets/carousel/baklava_sq.jpg";
 import imgMenemen from "@assets/carousel/menemen_real_large.png";
-import imgBenedict from "@assets/carousel/benedict_sq.jpg";
+import imgBenedict from "@assets/carousel/benedict_full_sq.png";
 import imgTurkey from "@assets/carousel/turkey_breast_chips_clean.png";
 import imgTartine from "@assets/carousel/tartine_new_sq.jpg";
 import imgCilbir from "@assets/carousel/cilbir_wood_match.png";
