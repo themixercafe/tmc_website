@@ -10,11 +10,11 @@ import {
 
 // Cafe Photos (all uniform square framing)
 import imgBaklava from "@assets/carousel/baklava_plate_wood.png";
-import imgMenemen from "@assets/carousel/menemen_real_bright.png";
+import imgMenemen from "@assets/carousel/menemen_shadowless.png";
 import imgBenedict from "@assets/carousel/benedict_full_sq.png";
 import imgTurkey from "@assets/carousel/turkey_breast_chips_clean.png";
 import imgTartine from "@assets/carousel/tartine_new_sq.jpg";
-import imgCilbir from "@assets/carousel/cilbir_wood_match.png";
+import imgCilbir from "@assets/carousel/cilbir_no_bread.png";
 import imgBrazilianOmelette from "@assets/carousel/brazilian_omelette_full_sq.png";
 import imgSucuk from "@assets/carousel/sucuk_wood_match.png";
 import imgTurkishTea from "@assets/carousel/turkish_tea_wood_match.png";
