@@ -20,7 +20,7 @@ import imgSucuk from "@assets/carousel/sucuk_board.png";
 import imgTurkishTea from "@assets/carousel/turkish_tea_istanbul.png";
 import imgTurkishCoffee from "@assets/carousel/turkish_coffee_scenic_view.png";
 import imgWafflesNew from "@assets/carousel/waffles_sq.jpg";
-import imgAcai from "@assets/acai_bowl_bright_bg.png";
+import imgAcai from "@assets/The_Mixer_Cafe_Premium_Açaí_Bowl_1797614753050.webp";
 
 const instagramPosts = [
   { id: 6, image: imgTurkey, caption: "Turkey breast sandwich on multigrain with crispy potato chips — fresh, clean & delicious 🥪 #sandwich #themixercafe", objectPosition: "center" },
@@ -80,7 +80,11 @@ export default function InstagramFeed() {
                   <img
                     src={post.image}
                     alt={post.caption}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    className={`w-full h-full transition-transform duration-500 ${
+                      post.id === 16
+                        ? "object-contain bg-[#fff7e9]"
+                        : "object-cover group-hover:scale-110"
+                    }`}
                     style={post.objectPosition ? { objectPosition: post.objectPosition } : undefined}
                   />
                   
