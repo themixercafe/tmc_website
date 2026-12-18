@@ -10,16 +10,16 @@ import {
 
 // Cafe Photos (all uniform square framing)
 import imgBaklava from "@assets/carousel/baklava_sq.jpg";
-import imgMenemen from "@assets/carousel/menemen_real_sq.png";
+import imgMenemen from "@assets/carousel/menemen_real_large.png";
 import imgBenedict from "@assets/carousel/benedict_sq.jpg";
 import imgTurkey from "@assets/carousel/turkey_breast_chips_clean.png";
 import imgTartine from "@assets/carousel/tartine_new_sq.jpg";
-import imgCilbir from "@assets/carousel/cilbir_matched_base.png";
+import imgCilbir from "@assets/carousel/cilbir_wood_match.png";
 import imgBrazilianOmelette from "@assets/brazilian_omelette_1786638409212.png";
 import imgSucuk from "@assets/carousel/sucuk_wood_match.png";
-import imgTurkishTea from "@assets/carousel/turkish_tea_istanbul.png";
-import imgTurkishCoffee from "@assets/carousel/turkish_coffee_scenic_view.png";
-import imgWafflesNew from "@assets/carousel/waffles_sq.jpg";
+import imgTurkishTea from "@assets/carousel/turkish_tea_wood_match.png";
+import imgTurkishCoffee from "@assets/carousel/turkish_coffee_wood_match.png";
+import imgWafflesNew from "@assets/carousel/waffles_wood_match.png";
 import imgAcai from "@assets/carousel/acai_bowl_wood_match.png";
 
 const instagramPosts = [
