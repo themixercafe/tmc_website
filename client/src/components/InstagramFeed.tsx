@@ -9,7 +9,7 @@ import {
 } from "@/components/ui/carousel";
 
 // Cafe Photos (all uniform square framing)
-import imgBaklava from "@assets/carousel/baklava_sq.jpg";
+import imgBaklava from "@assets/carousel/baklava_plate_wood.png";
 import imgMenemen from "@assets/carousel/menemen_real_large.png";
 import imgBenedict from "@assets/carousel/benedict_full_sq.png";
 import imgTurkey from "@assets/carousel/turkey_breast_chips_clean.png";
