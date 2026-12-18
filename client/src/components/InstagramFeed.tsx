@@ -16,7 +16,7 @@ import imgTurkey from "@assets/carousel/turkey_breast_chips_clean.png";
 import imgTartine from "@assets/carousel/tartine_new_sq.jpg";
 import imgCilbir from "@assets/carousel/cilbir_matched_base.png";
 import imgBrazilianOmelette from "@assets/brazilian_omelette_1786638409212.png";
-import imgSucuk from "@assets/carousel/sucuk_board.png";
+import imgSucuk from "@assets/carousel/sucuk_wood_match.png";
 import imgTurkishTea from "@assets/carousel/turkish_tea_istanbul.png";
 import imgTurkishCoffee from "@assets/carousel/turkish_coffee_scenic_view.png";
 import imgWafflesNew from "@assets/carousel/waffles_sq.jpg";
@@ -24,16 +24,16 @@ import imgAcai from "@assets/carousel/acai_bowl_wood_match.png";
 
 const instagramPosts = [
   { id: 6, image: imgTurkey, caption: "Turkey breast sandwich on multigrain with crispy potato chips — fresh, clean & delicious 🥪 #sandwich #themixercafe", objectPosition: "center" },
-  { id: 16, image: imgAcai, caption: "Açaí bowl #acai #themixercafe", objectPosition: "center" },
-  { id: 1, image: imgBaklava, caption: "Fresh pistachio baklava — a Turkish sweet treat! 🇹🇷 #baklava #turkishdessert #themixercafe", objectPosition: "center" },
   { id: 2, image: imgMenemen, caption: "Turkish scrambled eggs done right 🍳🇹🇷 #menemen #turkishbreakfast #themixercafe", objectPosition: "center" },
-  { id: 4, image: imgBenedict, caption: "Dear Benedict — poached eggs, Hollandaise & Canadian bacon on a croissant 🥚🥐 #brunch #themixercafe", objectPosition: "center" },
-  { id: 8, image: imgTartine, caption: "Croissant Tartine — two eggs, bacon, Swiss cheese, jam & butter 🥐🍳 #croissanttartine #frenchbreakfast #themixercafe", objectPosition: "center" },
-  { id: 9, image: imgCilbir, caption: "Çılbır — two poached eggs on garlic yogurt with butter spice sauce 🍳🇹🇷 #cilbir #turkishbreakfast #themixercafe", objectPosition: "center" },
-  { id: 10, image: imgBrazilianOmelette, caption: "Brazilian omelette stuffed with ham, cheese & green onion 🇧🇷🍳 #brazilianbreakfast #omelette #themixercafe", objectPosition: "center" },
-  { id: 11, image: imgSucuk, caption: "Sucuk Yumurta — Turkish sausage with two eggs cooked in a skillet 🇹🇷🍳 #sucuk #turkishbreakfast #themixercafe", objectPosition: "center" },
-  { id: 12, image: imgTurkishTea, caption: "Turkish çay — served the traditional way in a tulip glass ☕🇹🇷 #turkishtea #cay #themixercafe", objectPosition: "center" },
+  { id: 16, image: imgAcai, caption: "Açaí bowl #acai #themixercafe", objectPosition: "center" },
   { id: 13, image: imgTurkishCoffee, caption: "Turkish coffee with Turkish delight on the side — elegance in every sip ☕✨ #turkishcoffee #themixercafe", objectPosition: "center" },
+  { id: 9, image: imgCilbir, caption: "Çılbır — two poached eggs on garlic yogurt with butter spice sauce 🍳🇹🇷 #cilbir #turkishbreakfast #themixercafe", objectPosition: "center" },
+  { id: 8, image: imgTartine, caption: "Croissant Tartine — two eggs, bacon, Swiss cheese, jam & butter 🥐🍳 #croissanttartine #frenchbreakfast #themixercafe", objectPosition: "center" },
+  { id: 1, image: imgBaklava, caption: "Fresh pistachio baklava — a Turkish sweet treat! 🇹🇷 #baklava #turkishdessert #themixercafe", objectPosition: "center" },
+  { id: 11, image: imgSucuk, caption: "Sucuk Yumurta — Turkish sausage with two eggs cooked in a skillet 🇹🇷🍳 #sucuk #turkishbreakfast #themixercafe", objectPosition: "center" },
+  { id: 4, image: imgBenedict, caption: "Dear Benedict — poached eggs, Hollandaise & Canadian bacon on a croissant 🥚🥐 #brunch #themixercafe", objectPosition: "center" },
+  { id: 12, image: imgTurkishTea, caption: "Turkish çay — served the traditional way in a tulip glass ☕🇹🇷 #turkishtea #cay #themixercafe", objectPosition: "center" },
+  { id: 10, image: imgBrazilianOmelette, caption: "Brazilian omelette stuffed with ham, cheese & green onion 🇧🇷🍳 #brazilianbreakfast #omelette #themixercafe", objectPosition: "center" },
   { id: 14, image: imgWafflesNew, caption: "Belgian waffles with Nutella, fresh fruit, whipped cream & maple syrup #waffles #themixercafe", objectPosition: "center" },
 ];
 
