@@ -79,6 +79,9 @@ export default function Footer() {
                 <span>8:00 AM – 2:00 PM</span>
               </li>
             </ul>
+            <p className="mt-4 inline-block rounded-lg bg-secondary/15 border border-secondary/40 px-3.5 py-2 text-sm font-medium text-secondary">
+              Holiday Notice: We will be closed on Friday for the holidays.
+            </p>
           </div>
         </div>
 
